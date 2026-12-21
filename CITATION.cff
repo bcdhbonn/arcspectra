@@ -8,6 +8,10 @@ authors:
     email: matthias.lang@uni-bonn.de
     affiliation: "Bonn Center for Digital Humanities (BCDH), University of Bonn"
     orcid: "https://orcid.org/0000-0003-3047-2722"
+  - family-names: Grigowski
+    given-names: Edouard
+    affiliation: "Bonn Center for Digital Humanities (BCDH), University of Bonn"
+    orcid: "https://orcid.org/0000-0001-8640-3123"
 repository-code: "https://github.com/bcdhbonn/arcspectra"
 url: "https://github.com/bcdhbonn/arcspectra"
 license: GPL-3.0-or-later
