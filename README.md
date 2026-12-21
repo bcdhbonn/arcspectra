@@ -32,7 +32,7 @@ pip install -r requirements.txt
 
 ### 2. Run the Desktop GUI
 To launch the ArcSpectra desktop application:
-- **Windows Double-Click**: Open [run_gui.bat](file:///c:/Users/langm/sciebo/BCDH_Projektbox/1_BCDH%20Intern/Scripts/multispectral/multispectral/run_gui.bat).
+- **Windows Double-Click**: Open [run_gui.bat](run_gui.bat).
 - **Via Terminal**:
   ```bash
   python gui.py
@@ -40,7 +40,7 @@ To launch the ArcSpectra desktop application:
 
 ### 3. Run the Jupyter Notebook
 To run research scripts and batch processing:
-- **Windows Double-Click**: Open [run_notebook.bat](file:///c:/Users/langm/sciebo/BCDH_Projektbox/1_BCDH%20Intern/Scripts/multispectral/multispectral/run_notebook.bat).
+- **Windows Double-Click**: Open [run_notebook.bat](run_notebook.bat).
 - **Via Terminal**:
   ```bash
   jupyter notebook multispectral_processing.ipynb
@@ -50,13 +50,13 @@ To run research scripts and batch processing:
 
 ## 📁 File Structure
 
-- [gui.py](file:///c:/Users/langm/sciebo/BCDH_Projektbox/1_BCDH%20Intern/Scripts/multispectral/multispectral/gui.py): Main Tkinter GUI application, layouts, and OpenStreetMap rendering logic.
-- [processor.py](file:///c:/Users/langm/sciebo/BCDH_Projektbox/1_BCDH%20Intern/Scripts/multispectral/multispectral/processor.py): Dynamic math calculations engine utilizing Rasterio and NumPy.
-- [multispectral_processing.ipynb](file:///c:/Users/langm/sciebo/BCDH_Projektbox/1_BCDH%20Intern/Scripts/multispectral/multispectral/multispectral_processing.ipynb): Jupyter Notebook implementing the shared calculations engine.
-- [docs/WIKI_Guide.md](file:///c:/Users/langm/sciebo/BCDH_Projektbox/1_BCDH%20Intern/Scripts/multispectral/multispectral/docs/WIKI_Guide.md): Detailed user manual to be copy-pasted into the GitHub Wiki.
-- [compiled_indices.json](file:///c:/Users/langm/sciebo/BCDH_Projektbox/1_BCDH%20Intern/Scripts/multispectral/multispectral/compiled_indices.json): Pre-compiled database containing 182 Geopera formulas.
-- [sensor_templates.json](file:///c:/Users/langm/sciebo/BCDH_Projektbox/1_BCDH%20Intern/Scripts/multispectral/multispectral/sensor_templates.json): Persisted sensor presets.
-- [project_indices.json](file:///c:/Users/langm/sciebo/BCDH_Projektbox/1_BCDH%20Intern/Scripts/multispectral/multispectral/project_indices.json): Persisted active indices list.
+- [gui.py](gui.py): Main Tkinter GUI application, layouts, and OpenStreetMap rendering logic.
+- [processor.py](processor.py): Dynamic math calculations engine utilizing Rasterio and NumPy.
+- [multispectral_processing.ipynb](multispectral_processing.ipynb): Jupyter Notebook implementing the shared calculations engine.
+- [docs/WIKI_Guide.md](docs/WIKI_Guide.md): Detailed user manual to be copy-pasted into the GitHub Wiki.
+- [compiled_indices.json](compiled_indices.json): Pre-compiled database containing 182 Geopera formulas.
+- [sensor_templates.json](sensor_templates.json): Persisted sensor presets.
+- [project_indices.json](project_indices.json): Persisted active indices list.
 - `input/`: Folder where input multispectral GeoTIFF files should be placed.
 - `output/`: Folder where computed rasters and PNG plots are exported.
 
